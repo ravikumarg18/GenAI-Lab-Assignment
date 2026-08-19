@@ -1,0 +1,11 @@
+=== EXPERIMENT 02 EXECUTION OUTPUT ===
+
+=== Zero-shot ===
+Sentiment: Positive
+
+=== Few-shot ===
+Review: 'The product quality is excellent!'
+Sentiment: Positive
+
+=== Chain-of-Thought ===
+A: Let's think step by step. 120 - 45 = 75. 75 + 30 = 105. The answer is 105.

@@ -1,0 +1,5 @@
+=== EXPERIMENT 09 EXECUTION OUTPUT ===
+
+Generated Caption: a dog running through a grassy field
+Question: What animal is in the picture?
+Answer: dog

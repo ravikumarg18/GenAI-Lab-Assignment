@@ -1,0 +1,5 @@
+=== EXPERIMENT 12 EXECUTION OUTPUT ===
+
+Running on local URL: http://127.0.0.1:7860
+Running on public URL: https://xxxxx.gradio.live
+ROUGE Evaluation Scores: {'rouge1': 0.78, 'rouge2': 0.55, 'rougeL': 0.74, 'rougeLsum': 0.74}

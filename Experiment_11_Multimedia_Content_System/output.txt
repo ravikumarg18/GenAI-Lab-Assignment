@@ -1,0 +1,6 @@
+=== EXPERIMENT 11 EXECUTION OUTPUT ===
+
+Generated Text:
+Renewable energy sources like solar and wind reduce carbon emissions, lower energy costs over time, and help create a sustainable future for generations to come.
+Image saved as content_image.png
+Audio saved as content_audio.mp3

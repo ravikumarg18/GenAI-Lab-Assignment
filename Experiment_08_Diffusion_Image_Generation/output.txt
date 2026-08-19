@@ -1,0 +1,4 @@
+=== EXPERIMENT 08 EXECUTION OUTPUT ===
+
+Image generated and saved as generated_city.png
+(A 512x512 PNG image showing a futuristic city skyline with warm sunset lighting is produced and saved to disk.)

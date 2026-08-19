@@ -1,0 +1,4 @@
+=== EXPERIMENT 06 EXECUTION OUTPUT ===
+
+Retrieved Context: ['Retrieval-Augmented Generation combines document retrieval with text generation.', 'Vector databases store embeddings and support fast similarity search.']
+Answer: RAG combines document retrieval with text generation using vector databases.
